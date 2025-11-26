@@ -48,11 +48,11 @@ genderprediction ppt
 
 - Used:
 
-    VLOOKUP(last_letter, pivot_table, column, FALSE)
+          VLOOKUP(last_letter, pivot_table, column, FALSE)
 
 - Compared predicted vs actual gender using:
 
-    IF(predicted = actual, TRUE, FALSE)
+          IF(predicted = actual, TRUE, FALSE)
 
 #### 5️⃣ Model Evaluation Metrics
 
